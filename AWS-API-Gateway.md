@@ -16,6 +16,12 @@ The GET operation is unsecured and can be accessed directly via SWAGGER or rest 
 
 ![Architecture diagram](https://i.imgur.com/QnO6Q6F.png)
 
+## Technology Stack
+
+* AWS API gateway
+* AWS DynamoDB
+* Swagger 2.0
+
 ## Swagger Request GUI
 The Amazon API gateway can be accessed by using the Swagger UI hosted on the Swagger hub. [>>Link<<](https://app.swaggerhub.com/apis/shourie/customer-application/1)
 
